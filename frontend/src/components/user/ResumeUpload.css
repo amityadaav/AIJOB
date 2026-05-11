@@ -1,0 +1,67 @@
+.resume-upload-area {
+  border: 2px dashed var(--border);
+  border-radius: var(--radius-lg);
+  padding: 40px 24px;
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--transition);
+  background: var(--bg-elevated);
+}
+
+.resume-upload-area:hover,
+.resume-upload-area.dragover {
+  border-color: var(--accent);
+  background: var(--accent-glow);
+}
+
+.resume-upload-icon {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.resume-upload-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.resume-upload-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.resume-upload-sub span {
+  color: var(--accent);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.resume-uploaded {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: rgba(34,211,122,0.08);
+  border: 1px solid rgba(34,211,122,0.25);
+  border-radius: var(--radius);
+}
+
+.resume-uploaded-icon { font-size: 22px; }
+.resume-uploaded-name { flex: 1; font-size: 14px; font-weight: 500; }
+.resume-uploaded-size { font-size: 12px; color: var(--text-muted); }
+
+.resume-remove {
+  background: none;
+  border: none;
+  color: var(--danger);
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px;
+  transition: opacity var(--transition);
+}
+.resume-remove:hover { opacity: 0.7; }
+
+input[type="file"].hidden-input {
+  display: none;
+}

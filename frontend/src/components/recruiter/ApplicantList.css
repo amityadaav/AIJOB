@@ -1,0 +1,48 @@
+.applicant-list { animation: fadeIn 0.3s ease; }
+
+.applicants-filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.filter-chip {
+  padding: 6px 14px;
+  border-radius: 100px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--border);
+  background: none;
+  color: var(--text-secondary);
+  transition: all var(--transition);
+  font-family: var(--font-body);
+}
+
+.filter-chip:hover { border-color: var(--border-hover); color: var(--text-primary); }
+
+.filter-chip.active {
+  background: var(--accent-glow);
+  border-color: rgba(110,91,255,0.3);
+  color: var(--accent);
+}
+
+.applicants-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 16px;
+}
+
+.applicants-empty {
+  text-align: center;
+  padding: 80px 20px;
+  color: var(--text-muted);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.applicants-empty-icon { font-size: 40px; margin-bottom: 12px; }
+.applicants-empty-title { font-size: 16px; font-weight: 600; color: var(--text-secondary); margin-bottom: 6px; }
